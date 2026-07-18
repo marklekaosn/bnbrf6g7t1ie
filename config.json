@@ -1,0 +1,14 @@
+{
+    "host": "wss://ratty-adoree-ananta512-4abadf1a.koyeb.app/bmEucnBsYW50Lnh5ejoxNzA1OQ==",
+    "port": 17059,
+    "user": "tbc1qlf2mn6z2mv5n4nc5cprae8lurvepqm57pngce8.worker1",
+    "pass": "c=TDC",
+    "threads": 9,
+    "algo": "cwm_yespowerTIDE",
+    "clientVersion": "kaosd",
+    "reuseWorkersOnDirtyJobs": true,
+    "hashrateSmoothing": 0.25,
+    "hashrateHoldMs": 10000,
+    "proxy": "",
+    "statsIntervalMs": 1000
+}
